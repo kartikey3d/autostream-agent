@@ -1,0 +1,52 @@
+{
+  "company": "AutoStream",
+  "tagline": "Automated video editing tools for content creators",
+  "plans": [
+    {
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Basic editing tools",
+        "Email support"
+      ]
+    },
+    {
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI captions",
+        "Advanced editing tools",
+        "24/7 priority support"
+      ]
+    }
+  ],
+  "policies": [
+    "No refunds after 7 days of purchase",
+    "24/7 support is available only on the Pro plan",
+    "Basic plan users can upgrade to Pro at any time",
+    "Annual billing available at 20% discount",
+    "Free 7-day trial available for new users"
+  ],
+  "faqs": [
+    {
+      "question": "What platforms does AutoStream support?",
+      "answer": "AutoStream supports YouTube, Instagram, TikTok, Twitter/X, Facebook, and direct file exports."
+    },
+    {
+      "question": "Can I cancel anytime?",
+      "answer": "Yes, you can cancel your subscription anytime. No refunds are issued after 7 days of the billing period."
+    },
+    {
+      "question": "Does AutoStream support team accounts?",
+      "answer": "Team plans are available on request. Contact sales for custom pricing."
+    },
+    {
+      "question": "What video formats are supported?",
+      "answer": "AutoStream supports MP4, MOV, AVI, and WebM for both input and output."
+    }
+  ]
+}
